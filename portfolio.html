@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Automata AI Portfolio - Explore our AI automation, web development, and creative projects.">
+    <meta name="keywords" content="AI projects, web development portfolio, creative work, case studies">
+    <meta name="author" content="Automata AI">
+    <title>Portfolio - Automata AI</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header" role="banner">
+        <nav class="nav-container" role="navigation" aria-label="Main navigation">
+            <div class="logo">
+                <a href="index.html" aria-label="Automata AI Home">
+                    <span class="logo-text">Automata<span class="logo-accent">AI</span></span>
+                </a>
+            </div>
+            <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html" class="active">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1 class="page-title">Projects & <span class="gradient-text">Demonstrations</span></h1>
+                <p class="page-subtitle">This portfolio includes conceptual, demo, and sample projects created to demonstrate capabilities.</p>
+            </div>
+        </section>
+
+        <section class="portfolio-filters">
+            <div class="container">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="ai">AI & Automation</button>
+                    <button class="filter-btn" data-filter="web">Web Development</button>
+                    <button class="filter-btn" data-filter="creative">Creative & Design</button>
+                    <button class="filter-btn" data-filter="ads">Advertising</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="portfolio-grid-section">
+            <div class="container">
+                <div class="portfolio-grid">
+                    
+                    <article class="portfolio-item" data-category="ai">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder ai-placeholder"></div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">AI & Automation</span>
+                            <h3>Customer Support AI Agent</h3>
+                            <p>Intelligent chatbot system designed to handle customer inquiries, qualify leads, and provide 24/7 support with natural language processing.</p>
+                            <div class="portfolio-meta">
+                                <div class="tools-used">
+                                    <strong>Tools:</strong> OpenAI GPT-4, LangChain, Python, API Integration
+                                </div>
+                                <div class="outcome">
+                                    <strong>Demo Result:</strong> 85% query resolution rate, estimated 60% reduction in support tickets
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-item" data-category="web">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder web-placeholder"></div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">Web Development</span>
+                            <h3>Modern SaaS Landing Page</h3>
+                            <p>High-conversion landing page for a SaaS product featuring responsive design, smooth animations, and integrated analytics.</p>
+                            <div class="portfolio-meta">
+                                <div class="tools-used">
+                                    <strong>Tools:</strong> HTML5, CSS3, JavaScript, React, Tailwind CSS
+                                </div>
+                                <div class="outcome">
+                                    <strong>Demo Result:</strong> 98/100 PageSpeed score, optimized conversion funnel
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-item" data-category="ai">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder ai-placeholder"></div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">AI & Automation</span>
+                            <h3>Email Campaign Automation System</h3>
+                            <p>AI-powered email marketing automation that personalizes content based on user behavior and engagement patterns.</p>
+                            <div class="portfolio-meta">
+                                <div class="tools-used">
+                                    <strong>Tools:</strong> Python, AI APIs, Email Marketing Platforms, Analytics
+                                </div>
+                                <div class="outcome">
+                                    <strong>Estimated Result:</strong> 40% increase in open rates, 25% boost in click-through rates
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-item" data-category="creative">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder design-placeholder"></div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">Creative & Design</span>
+                            <h3>Brand Identity Package</h3>
+                            <p>Complete brand identity system including logo design, color palette, typography guidelines, and marketing collateral.</p>
+                            <div class="portfolio-meta">
+                                <div class="tools-used">
+                                    <strong>Tools:</strong> Adobe Illustrator, Photoshop, Figma
+                                </div>
+                                <div class="outcome">
+                                    <strong>Demo Result:</strong> Cohesive brand identity with 15+ deliverables
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-item" data-category="web">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder web-placeholder"></div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">Web Development</span>
+                            <h3>E-Commerce Product Showcase</h3>
+                            <p>Responsive e-commerce product page with dynamic filtering, shopping cart functionality, and seamless checkout experience.</p>
+                            <div class="portfolio-meta">
+                                <div class="tools-used">
+                                    <strong>Tools:</strong> React, Node.js, Stripe API, MongoDB
+                                </div>
+                                <div class="outcome">
+                                    <strong>Demo Result:</strong> Mobile-optimized, fast-loading product catalog
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-item" data-category="ads">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder ads-placeholder"></div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">Advertising</span>
+                            <h3>Google Ads Campaign Strategy</h3>
+                            <p>Comprehensive Google Ads campaign including keyword research, ad copy, landing page optimization, and conversion tracking.</p>
+                            <div class="portfolio-meta">
+                                <div class="tools-used">
+                                    <strong>Tools:</strong> Google Ads, Google Analytics, Keyword Planner
+                                </div>
+                                <div class="outcome">
+                                    <strong>Estimated Result:</strong> 3.2 ROAS (Return on Ad Spend), 180% increase in qualified leads
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-item" data-category="creative">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder design-placeholder"></div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">Creative & Design</span>
+                            <h3>YouTube Thumbnail Series</h3>
+                            <p>Eye-catching YouTube thumbnail designs optimized for click-through rates with bold typography and vibrant visuals.</p>
+                            <div class="portfolio-meta">
+                                <div class="tools-used">
+                                    <strong>Tools:</strong> Photoshop, Canva Pro, Typography Tools
+                                </div>
+                                <div class="outcome">
+                                    <strong>Demo Result:</strong> 30+ unique thumbnail designs with cohesive style
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-item" data-category="ai">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder ai-placeholder"></div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">AI & Automation</span>
+                            <h3>Content Generation Workflow</h3>
+                            <p>Automated content creation system that generates blog posts, social media content, and email newsletters using AI.</p>
+                            <div class="portfolio-meta">
+                                <div class="tools-used">
+                                    <strong>Tools:</strong> GPT-4, Custom Prompts, Content Management APIs
+                                </div>
+                                <div class="outcome">
+                                    <strong>Estimated Result:</strong> 70% time savings on content production
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-item" data-category="ads">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder ads-placeholder"></div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">Advertising</span>
+                            <h3>Meta Ads Social Campaign</h3>
+                            <p>Multi-platform Facebook and Instagram advertising campaign with audience segmentation and retargeting strategies.</p>
+                            <div class="portfolio-meta">
+                                <div class="tools-used">
+                                    <strong>Tools:</strong> Meta Business Suite, Facebook Ads Manager, Pixel Tracking
+                                </div>
+                                <div class="outcome">
+                                    <strong>Estimated Result:</strong> $0.42 cost per lead, 12% conversion rate
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-item" data-category="web">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder web-placeholder"></div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">Web Development</span>
+                            <h3>Interactive Portfolio Website</h3>
+                            <p>Modern portfolio website with smooth animations, dark mode toggle, and dynamic project filtering system.</p>
+                            <div class="portfolio-meta">
+                                <div class="tools-used">
+                                    <strong>Tools:</strong> HTML, CSS, JavaScript, GSAP Animations
+                                </div>
+                                <div class="outcome">
+                                    <strong>Demo Result:</strong> Fully responsive, accessible, and SEO-optimized
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-item" data-category="creative">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder design-placeholder"></div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">Creative & Design</span>
+                            <h3>Product Photography Enhancement</h3>
+                            <p>Professional image editing including background removal, color correction, and enhancement for e-commerce products.</p>
+                            <div class="portfolio-meta">
+                                <div class="tools-used">
+                                    <strong>Tools:</strong> Photoshop, Lightroom, AI Enhancement Tools
+                                </div>
+                                <div class="outcome">
+                                    <strong>Demo Result:</strong> 100+ images processed with consistent quality
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-item" data-category="ai">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder ai-placeholder"></div>
+                        </div>
+                        <div class="portfolio-content">
+                            <span class="portfolio-category">AI & Automation</span>
+                            <h3>Lead Qualification System</h3>
+                            <p>Intelligent lead scoring and qualification system that prioritizes sales opportunities using machine learning.</p>
+                            <div class="portfolio-meta">
+                                <div class="tools-used">
+                                    <strong>Tools:</strong> Python, Machine Learning, CRM Integration
+                                </div>
+                                <div class="outcome">
+                                    <strong>Estimated Result:</strong> 45% improvement in sales team efficiency
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="portfolio-note">
+            <div class="container">
+                <div class="note-card">
+                    <h3>Note on Portfolio Projects</h3>
+                    <p>
+                        The projects displayed here include conceptual work, demonstrations, and sample projects created to showcase technical capabilities and creative expertise. Results shown are either from demo implementations or estimated projections based on industry benchmarks. Each project represents the type and quality of work delivered to clients.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Have a Project in Mind?</h2>
+                    <p>Let's create something exceptional together</p>
+                    <a href="contact.html" class="btn btn-primary">Start Your Project</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo-text">Automata<span class="logo-accent">AI</span></div>
+                    <p>Intelligent digital solutions powered by AI</p>
+                    <p class="footer-email">
+                        <a href="mailto:automatadotai@gmail.com">automatadotai@gmail.com</a>
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Navigation</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="services.html">Services</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Resources</h4>
+                        <ul>
+                            <li><a href="portfolio.html">Portfolio</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                            <li><a href="privacy.html">Privacy Policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Automata AI. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/portfolio.js"></script>
+</body>
+</html>
